@@ -1,4 +1,3 @@
-## WIP update
 ### In this section we will have updates on the overall progress and general notes about the project
 
 **04/03/21**
