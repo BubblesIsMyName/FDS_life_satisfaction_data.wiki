@@ -1,9 +1,8 @@
-## WIP Updates
+## For additional resources on the dataset and materials produced during the project:
 
-### In this section we will have updates on the overall progress and general notes about the project
+https://drive.google.com/drive/folders/1QXw6BfepCWCoMP3isjvrZ1U9edzRgcJ0?usp=sharing
 
-**04/03/21**
-@kgalsworthy converted the 2016 dataset to .csv format. And we are setting up the project.
-
-**05/03/21**
-@kgalsworthy drafted life satisfaction replication.
+* Presentation Materials
+* Short descriptions of the questions in the questionnaire.
+* Questionnaire 
+* Life in transition report
